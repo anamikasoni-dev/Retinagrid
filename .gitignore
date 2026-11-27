@@ -1,0 +1,50 @@
+# --- Secrets / environment ---
+.env
+.env.*
+!.env.example
+
+# --- Patient data / database (contains images + IDs — never commit) ---
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+retinagrid.db
+instance/
+
+# --- Patient images live on disk under data/images/, one folder per case —
+# never commit real screening data. Keep the folder structure itself. ---
+data/
+!data/.gitkeep
+!data/images/.gitkeep
+
+# --- Uploaded / generated files / model weights ---
+uploads/
+data/uploads/
+data/raw/
+generated_reports/
+*.pdf
+!README.pdf
+*.pt
+*.pth
+*.onnx
+*.h5
+*.weights
+models/*.bin
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Logs ---
+*.log
